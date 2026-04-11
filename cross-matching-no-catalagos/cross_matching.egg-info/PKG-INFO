@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: cross-matching
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.14
+Requires-Dist: astropy>=7.2.0
+Requires-Dist: dask>=2026.3.0
+Requires-Dist: hats-import>=0.9.0
+Requires-Dist: lsdb>=0.9.0
+Requires-Dist: matplotlib>=3.10.8

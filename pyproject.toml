@@ -1,0 +1,6 @@
+[project]
+name = "cross-matching-no-catalagos-20260411t142053z-3-001"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = []
